@@ -1,5 +1,33 @@
 [
   {
+    "name": "pgDay Paris 2027: A PostgreSQL rendezvous in Paris",
+    "details": [],
+    "parsed_date": null,
+    "location": null,
+    "status": null,
+    "id": "pgday_paris_2027_a_postgresql_rendezvous_in_paris"
+  },
+  {
+    "name": "Posted on 2026-11-30 by pgDay Paris",
+    "details": [
+      "Community Conferences"
+    ],
+    "parsed_date": null,
+    "location": null,
+    "status": null,
+    "id": "posted_on_2026-11-30_by_pgday_paris"
+  },
+  {
+    "name": "pgDay Paris 2027 returns on Thursday, March 18, 2027, at the Paris Marriott Opera Ambassador. Whether you work with PostgreSQL …",
+    "details": [
+      "Read more..."
+    ],
+    "parsed_date": null,
+    "location": null,
+    "status": null,
+    "id": "pgday_paris_2027_returns_on_thursday_march_18_2027_at_the_paris_marriott_opera_ambassador_whether_you_work_with_postgresql"
+  },
+  {
     "name": "PGConf.dev 2027 Call for Proposals is Open",
     "details": [
       "Posted on 2026-11-23 by Slonik Events Canada",
@@ -170,27 +198,6 @@
   {
     "name": "The PostgreSQL Conference Poland - PGConf.PL 2026 - Call for Papers is now officially open! We invite PostgreSQL practitioners, developers, …",
     "details": [
-      "Read more..."
-    ],
-    "parsed_date": null,
-    "location": null,
-    "status": null,
-    "id": "the_postgresql_conference_poland_-_pgconfpl_2026_-_call_for_papers_is_now_officially_open_we_invite_postgresql_practitioners_developers"
-  },
-  {
-    "name": "Swiss PGDay 2026: Schedule Published + New BoF Format",
-    "details": [
-      "Posted on 2026-05-21 by Swiss PostgreSQL Users Group",
-      "Community Conferences"
-    ],
-    "parsed_date": null,
-    "location": null,
-    "status": null,
-    "id": "swiss_pgday_2026_schedule_published__new_bof_format"
-  },
-  {
-    "name": "The schedule is now online. New this year: Birds of a Feather (BoF). Registration is moving quickly. Swiss PGDay 2026 …",
-    "details": [
       "Read more...",
       "Older news...",
       "News articles are either from the PostgreSQL project or contributeed by other related organisations. If you wish to share news",
@@ -199,6 +206,6 @@
     "parsed_date": "related to PostgreSQL, you may submit your own articles for consideration after logging in.",
     "location": null,
     "status": null,
-    "id": "the_schedule_is_now_online_new_this_year_birds_of_a_feather_bof_registration_is_moving_quickly_swiss_pgday_2026"
+    "id": "the_postgresql_conference_poland_-_pgconfpl_2026_-_call_for_papers_is_now_officially_open_we_invite_postgresql_practitioners_developers"
   }
 ]
