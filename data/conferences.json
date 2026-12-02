@@ -1,5 +1,26 @@
 [
   {
+    "name": "CERN PGDay 2027: Schedule Published",
+    "details": [
+      "Posted on 2026-12-02 by Swiss PostgreSQL Users Group",
+      "Community Conferences"
+    ],
+    "parsed_date": null,
+    "location": null,
+    "status": null,
+    "id": "cern_pgday_2027_schedule_published"
+  },
+  {
+    "name": "Seven PostgreSQL talks, one track, one day at CERN. Registration is open until 8 February. CERN PGDay 2027 A day …",
+    "details": [
+      "Read more..."
+    ],
+    "parsed_date": null,
+    "location": null,
+    "status": null,
+    "id": "seven_postgresql_talks_one_track_one_day_at_cern_registration_is_open_until_8_february_cern_pgday_2027_a_day"
+  },
+  {
     "name": "pgDay Paris 2027: A PostgreSQL rendezvous in Paris",
     "details": [],
     "parsed_date": null,
@@ -170,34 +191,6 @@
   {
     "name": "PGDay UK is back on September 8 2026, held at the Cavendish Conference Centre in London, UK. Our schedule is …",
     "details": [
-      "Read more..."
-    ],
-    "parsed_date": null,
-    "location": null,
-    "status": null,
-    "id": "pgday_uk_is_back_on_september_8_2026_held_at_the_cavendish_conference_centre_in_london_uk_our_schedule_is"
-  },
-  {
-    "name": "PGConf.PL 2026 Call for Papers Open",
-    "details": [],
-    "parsed_date": null,
-    "location": null,
-    "status": null,
-    "id": "pgconfpl_2026_call_for_papers_open"
-  },
-  {
-    "name": "Posted on 2026-06-04 by PGConf.PL",
-    "details": [
-      "Community Conferences"
-    ],
-    "parsed_date": null,
-    "location": null,
-    "status": null,
-    "id": "posted_on_2026-06-04_by_pgconfpl"
-  },
-  {
-    "name": "The PostgreSQL Conference Poland - PGConf.PL 2026 - Call for Papers is now officially open! We invite PostgreSQL practitioners, developers, …",
-    "details": [
       "Read more...",
       "Older news...",
       "News articles are either from the PostgreSQL project or contributeed by other related organisations. If you wish to share news",
@@ -206,6 +199,6 @@
     "parsed_date": "related to PostgreSQL, you may submit your own articles for consideration after logging in.",
     "location": null,
     "status": null,
-    "id": "the_postgresql_conference_poland_-_pgconfpl_2026_-_call_for_papers_is_now_officially_open_we_invite_postgresql_practitioners_developers"
+    "id": "pgday_uk_is_back_on_september_8_2026_held_at_the_cavendish_conference_centre_in_london_uk_our_schedule_is"
   }
 ]
