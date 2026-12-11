@@ -1,5 +1,31 @@
 [
   {
+    "name": "PGConf.de 2027 – CFP is Open",
+    "details": [
+      "Posted on 2026-12-10 by PostgreSQL User Group Germany",
+      "Community Conferences"
+    ],
+    "parsed_date": null,
+    "location": null,
+    "status": null,
+    "id": "pgconfde_2027__cfp_is_open"
+  },
+  {
+    "name": "PGConf.de 2027 will take place on 13 and 14 April 2027 at the Haus der Technik in Essen, Germany — …",
+    "details": [
+      "Read more...",
+      "Prague PostgreSQL Developer Day 2027 / May 18-19",
+      "Posted on 2026-12-10 by CSPUG (Czech and Slovak PostgreSQL Users Group)",
+      "Community Conferences",
+      "Prague PostgreSQL Developer Day 2027 (P2D2 2027) will be held on May 18-19 in Prague, Czech Republic. The conference focuses …",
+      "Read more..."
+    ],
+    "parsed_date": "Prague PostgreSQL Developer Day 2027 (P2D2 2027) will be held on May 18-19 in Prague, Czech Republic. The conference focuses …",
+    "location": null,
+    "status": null,
+    "id": "pgconfde_2027_will_take_place_on_13_and_14_april_2027_at_the_haus_der_technik_in_essen_germany"
+  },
+  {
     "name": "CERN PGDay 2027: Schedule Published",
     "details": [
       "Posted on 2026-12-02 by Swiss PostgreSQL Users Group",
@@ -166,32 +192,6 @@
     "name": "Hey there, Mark your calendars: PGConf India 2027 is set for March 2–5, 2027 at the Sheraton Grand Hotel at …",
     "details": [
       "Read more...",
-      "Postgres Summit US 2026 Schedule is now live!",
-      "Posted on 2026-08-07 by United States PostgreSQL Association",
-      "Community Conferences",
-      "Hi all, The talk schedule for Postgres Summit US 2026 is now published. Browse it here: Talk Schedule The summit …",
-      "Read more..."
-    ],
-    "parsed_date": null,
-    "location": null,
-    "status": "Hi all, The talk schedule for Postgres Summit US 2026 is now published. Browse it here: Talk Schedule The summit …",
-    "id": "hey_there_mark_your_calendars_pgconf_india_2027_is_set_for_march_25_2027_at_the_sheraton_grand_hotel_at"
-  },
-  {
-    "name": "PGDay.UK 2026: Schedule up, registration open",
-    "details": [
-      "Posted on 2026-06-26 by PostgreSQL Europe",
-      "Community Conferences"
-    ],
-    "parsed_date": null,
-    "location": null,
-    "status": null,
-    "id": "pgdayuk_2026_schedule_up_registration_open"
-  },
-  {
-    "name": "PGDay UK is back on September 8 2026, held at the Cavendish Conference Centre in London, UK. Our schedule is …",
-    "details": [
-      "Read more...",
       "Older news...",
       "News articles are either from the PostgreSQL project or contributeed by other related organisations. If you wish to share news",
       "related to PostgreSQL, you may submit your own articles for consideration after logging in."
@@ -199,6 +199,6 @@
     "parsed_date": "related to PostgreSQL, you may submit your own articles for consideration after logging in.",
     "location": null,
     "status": null,
-    "id": "pgday_uk_is_back_on_september_8_2026_held_at_the_cavendish_conference_centre_in_london_uk_our_schedule_is"
+    "id": "hey_there_mark_your_calendars_pgconf_india_2027_is_set_for_march_25_2027_at_the_sheraton_grand_hotel_at"
   }
 ]
