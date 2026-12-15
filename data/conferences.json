@@ -1,5 +1,18 @@
 [
   {
+    "name": "PGDay Boston 2027 Call for Papers is open",
+    "details": [
+      "Posted on 2026-12-14 by Frank Days",
+      "Community Conferences",
+      "We're looking for talks on any PostgreSQL topic: real-world deployments, performance and tuning, operations, development, extensions, tooling, and what's new …",
+      "Read more..."
+    ],
+    "parsed_date": null,
+    "location": null,
+    "status": null,
+    "id": "pgday_boston_2027_call_for_papers_is_open"
+  },
+  {
     "name": "PGConf.de 2027 – CFP is Open",
     "details": [
       "Posted on 2026-12-10 by PostgreSQL User Group Germany",
@@ -163,34 +176,6 @@
   {
     "name": "CERN PGDay 2027 Date: Friday, February 12, 2027 Location: CERN Campus, Geneva, Switzerland / Suisse Romande Language: English Organizers: Swiss …",
     "details": [
-      "Read more..."
-    ],
-    "parsed_date": null,
-    "location": null,
-    "status": null,
-    "id": "cern_pgday_2027_date_friday_february_12_2027_location_cern_campus_geneva_switzerland__suisse_romande_language_english_organizers_swiss"
-  },
-  {
-    "name": "PGConf India 2027 - Dates Announced and CFP Open",
-    "details": [],
-    "parsed_date": null,
-    "location": null,
-    "status": null,
-    "id": "pgconf_india_2027_-_dates_announced_and_cfp_open"
-  },
-  {
-    "name": "Posted on 2026-09-05 by PGConf India",
-    "details": [
-      "Community Conferences"
-    ],
-    "parsed_date": null,
-    "location": null,
-    "status": null,
-    "id": "posted_on_2026-09-05_by_pgconf_india"
-  },
-  {
-    "name": "Hey there, Mark your calendars: PGConf India 2027 is set for March 2–5, 2027 at the Sheraton Grand Hotel at …",
-    "details": [
       "Read more...",
       "Older news...",
       "News articles are either from the PostgreSQL project or contributeed by other related organisations. If you wish to share news",
@@ -199,6 +184,6 @@
     "parsed_date": "related to PostgreSQL, you may submit your own articles for consideration after logging in.",
     "location": null,
     "status": null,
-    "id": "hey_there_mark_your_calendars_pgconf_india_2027_is_set_for_march_25_2027_at_the_sheraton_grand_hotel_at"
+    "id": "cern_pgday_2027_date_friday_february_12_2027_location_cern_campus_geneva_switzerland__suisse_romande_language_english_organizers_swiss"
   }
 ]
